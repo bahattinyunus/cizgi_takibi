@@ -1003,3 +1003,7 @@ Bu proje, açık kaynak topluluğunun katkıları ve aşağıdaki kaynakların d
 <p align="center">
   <a href="#-i̇çindekiler">↑ Başa Dön</a>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
